@@ -1,0 +1,13 @@
+# Add project dependencies here
+streamlit
+python-telegram-bot
+pandas
+plotly
+pydantic
+python-dateutil
+apscheduler
+openpyxl
+reportlab
+Pillow
+pytesseract
+opencv-python

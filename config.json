@@ -1,0 +1,15 @@
+{
+  "telegram": {
+    "token": ""
+  },
+  "currency": "₹",
+  "theme": "dark",
+  "timezone": "Asia/Kolkata",
+  "monthly_budget": 50000,
+  "backup_time": "02:00",
+  "category_budgets": {
+    "food": 8000,
+    "travel": 5000,
+    "shopping": 6000
+  }
+}
